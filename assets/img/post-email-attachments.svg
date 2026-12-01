@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#4c1d95"/><stop offset="1" stop-color="#7c3aed"/></linearGradient>
+<radialGradient id="gl"><stop stop-color="#f0abfc" stop-opacity=".9"/><stop offset="1" stop-color="#f0abfc" stop-opacity="0"/></radialGradient>
+<radialGradient id="ball" cx=".3" cy=".25"><stop stop-color="#fff"/><stop offset=".35" stop-color="#f0abfc"/><stop offset="1" stop-color="#7c3aed"/></radialGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff" stop-opacity=".34"/><stop offset="1" stop-color="#fff" stop-opacity=".08"/></linearGradient></defs>
+<rect width="640" height="360" fill="url(#bg)"/>
+<circle cx="536" cy="60" r="220" fill="url(#gl)" opacity=".65"/><circle cx="60" cy="350" r="190" fill="url(#gl)" opacity=".4"/>
+<g fill="none" stroke="#fff" stroke-opacity=".13"><ellipse cx="320" cy="400" rx="90" ry="38"/><ellipse cx="320" cy="400" rx="180" ry="76"/><ellipse cx="320" cy="400" rx="270" ry="114"/><ellipse cx="320" cy="400" rx="360" ry="152"/><ellipse cx="320" cy="400" rx="450" ry="190"/></g>
+<circle cx="434" cy="157" r="4" fill="#fff" opacity="0.38"/><circle cx="235" cy="237" r="6" fill="#fff" opacity="0.39"/><circle cx="574" cy="183" r="6" fill="#fff" opacity="0.56"/><circle cx="83" cy="297" r="6" fill="#fff" opacity="0.27"/><circle cx="494" cy="329" r="2" fill="#fff" opacity="0.27"/><circle cx="173" cy="280" r="3" fill="#fff" opacity="0.51"/><circle cx="137" cy="80" r="4" fill="#fff" opacity="0.32"/><circle cx="385" cy="326" r="3" fill="#fff" opacity="0.59"/><circle cx="243" cy="213" r="6" fill="#fff" opacity="0.36"/><circle cx="166" cy="20" r="4" fill="#fff" opacity="0.26"/><circle cx="337" cy="148" r="2" fill="#fff" opacity="0.23"/><circle cx="450" cy="47" r="4" fill="#fff" opacity="0.59"/><circle cx="570" cy="14" r="3" fill="#fff" opacity="0.52"/><circle cx="175" cy="303" r="6" fill="#fff" opacity="0.34"/><circle cx="538" cy="224" r="4" fill="#fff" opacity="0.25"/><circle cx="314" cy="294" r="4" fill="#fff" opacity="0.24"/><circle cx="600" cy="317" r="2" fill="#fff" opacity="0.29"/><circle cx="76" cy="147" r="4" fill="#fff" opacity="0.35"/><circle cx="175" cy="77" r="3" fill="#fff" opacity="0.19"/><circle cx="451" cy="313" r="6" fill="#fff" opacity="0.44"/><circle cx="569" cy="51" r="6" fill="#fff" opacity="0.22"/><circle cx="513" cy="258" r="4" fill="#fff" opacity="0.36"/>
+<ellipse cx="320" cy="318" rx="130" ry="16" fill="#000" opacity=".25"/>
+<g transform="translate(320 176) rotate(6)"><rect x="-104" y="-116" width="208" height="224" rx="36" fill="#4c1d95" opacity=".45" transform="translate(22 14) rotate(7)"/>
+<rect x="-112" y="-120" width="224" height="236" rx="38" fill="url(#glass)" stroke="#fff" stroke-opacity=".55" stroke-width="2"/>
+<g transform="translate(-80 -82) scale(.8)" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"><rect x="22" y="46" width="156" height="108" rx="16"/><path d="m28 58 72 56 72-56"/></g></g>
+<circle cx="119" cy="118" r="36" fill="url(#ball)"/><circle cx="520" cy="285" r="25" fill="url(#ball)"/>
+<rect x="515" y="61" width="48" height="48" rx="13" fill="url(#glass)" stroke="#fff" stroke-opacity=".5" transform="rotate(18 536 90)"/>
+</svg>
